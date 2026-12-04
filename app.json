@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "FINANPER",
+    "slug": "finanper",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "finanper",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#0B2545"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "pe.edu.utea.finanper"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B2545"
+      },
+      "package": "pe.edu.utea.finanper"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-error-container": "#93000a", "surface-dim": "#cbdbf5", "error": "#ba1a1a", "on-tertiary": "#ffffff", "primary-fixed": "#d5e3ff", "surface-tint": "#495f82", "primary-container": "#0b2545", "secondary-fixed-dim": "#adc6ff", "surface-container-low": "#eff4ff", "on-secondary-container": "#234886", "outline-variant": "#c4c6cf", "surface-container-lowest": "#ffffff", "on-tertiary-fixed-variant": "#0039b5", "on-secondary": "#ffffff", "outline": "#74777f", "on-secondary-fixed": "#001a41", "on-surface-variant": "#44474e", "on-error": "#ffffff", "surface-bright": "#f8f9ff", "on-tertiary-container": "#6183ff", "secondary": "#3b5d9d", "background": "#f8f9ff", "on-primary-fixed": "#001c3b", "on-primary-container": "#778db2", "primary-fixed-dim": "#b1c7f0", "inverse-on-surface": "#eaf1ff", "on-tertiary-fixed": "#001551", "inverse-primary": "#b1c7f0", "error-container": "#ffdad6", "inverse-surface": "#213145", "surface-container-high": "#dce9ff", "surface-variant": "#d3e4fe", "tertiary-fixed": "#dce1ff", "on-background": "#0b1c30", "surface": "#f8f9ff", "secondary-fixed": "#d8e2ff", "on-primary-fixed-variant": "#314769", "on-secondary-fixed-variant": "#1f4584", "tertiary": "#000b36", "on-primary": "#ffffff", "secondary-container": "#97b8ff", "tertiary-fixed-dim": "#b7c4ff", "surface-container-highest": "#d3e4fe", "primary": "#001026", "surface-container": "#e5eeff", "on-surface": "#0b1c30", "tertiary-container": "#001c66" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "margin": "1.25rem", "gutter": "1rem", "space-sm": "0.5rem", "gutter-mobile": "0.75rem", "space-md": "1rem", "space-xl": "2rem", "space-lg": "1.5rem", "margin-mobile": "1rem" }, fontFamily: { "headline-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "footer-institutional": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "display-currency": ["Plus Jakarta Sans"] }, fontSize: { "headline-lg": ["28px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "700" }], "headline-sm": ["18px", { lineHeight: "24px", fontWeight: "600" }], "footer-institutional": ["10px", { lineHeight: "14px", letterSpacing: "0.04em", fontWeight: "500" }], "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.02em", fontWeight: "600" }], "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }], "label-md": ["13px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "600" }], "body-sm": ["12px", { lineHeight: "16px", fontWeight: "400" }], "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }], "headline-md": ["22px", { lineHeight: "28px", letterSpacing: "-0.01em", fontWeight: "600" }], "display-currency": ["36px", { lineHeight: "44px", letterSpacing: "-0.03em", fontWeight: "700" }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="FINANPER Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrA3MYd5ReFI0TUR9xCxiLsi9-U-oBzcCj1w6lneGsjMbTUQyuoo_aNDBaqByUntYMqyTjO-JFsIdgEs9BLQ0gtbd4JPyjKUISvpDl174PM-mmlqhVYGxoyYJefKZob1LRI0ZGa3WWffOaBQU0srWUEkfothMA9SO_xduiYABXnu6vPzjsw103aGkQntiqLb9iKc12Om2RChzYJ2HqNAQZs_jzId11a9vN2XkF1NXZ94"/><span class="font-headline-sm text-headline-sm text-primary tracking-tight">FINANPER</span></div><div class="flex items-center gap-space-sm"><button aria-label="Notificaciones" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined">notifications</span></button><a class="w-11 h-11 flex items-center justify-center rounded-full transition-transform active:scale-95" data-path="perfil" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBG9NUhO3cGohoPbQsB4KYhubx7DEIbn8ri9MStytyXN0AzwwSrDq5CzNyLNGIMfW-EVOcDeRBVp9Pt_6cnwhocN35TnKj2I5b39e5SAfneNzc3UW4hrJpBJz2zL1OeNlCc7s8rpKVcSEK4gTJYOU_k5jUYqDpaLAu2rXTVLisKAVsH4iiDppHzUMhxTUn3_U0QvVKic8-AWGPzENAUsqORmCIn9EEQHRMwskngpkU"/></a></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full px-margin-mobile pb-space-lg gap-space-lg">
+<!-- Header Context & Sub-navigation -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Reporte Financiero</span>
+<h1 class="font-headline-md text-headline-md text-on-surface">Análisis de Gastos</h1>
+</div>
+<button aria-label="Exportar opciones" class="w-11 h-11 flex items-center justify-center rounded-xl bg-surface-container-low text-secondary active:scale-95 transition-transform" id="btn-export-top" type="button">
+<span class="material-symbols-outlined text-[20px]">ios_share</span>
+</button>
+</div>
+</div>
+<!-- Period Selector Pills (Horizontal Scroll) -->
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-1 -mx-margin-mobile px-margin-mobile">
+<button class="period-chip px-space-md py-2 rounded-full font-label-md text-label-md whitespace-nowrap bg-surface-container-low text-on-surface-variant transition-all hover:bg-surface-container active:scale-95" type="button">
+      Semana
+    </button>
+<button class="period-chip px-space-md py-2 rounded-full font-label-md text-label-md whitespace-nowrap bg-primary-container text-surface-bright shadow-sm active:scale-95 transition-all" type="button">
+      Mes Actual (Octubre)
+    </button>
+<button class="period-chip px-space-md py-2 rounded-full font-label-md text-label-md whitespace-nowrap bg-surface-container-low text-on-surface-variant transition-all hover:bg-surface-container active:scale-95" type="button">
+      Año 2023
+    </button>
+<button class="period-chip flex items-center gap-1 px-space-md py-2 rounded-full font-label-md text-label-md whitespace-nowrap bg-surface-container-low text-on-surface-variant transition-all hover:bg-surface-container active:scale-95" type="button">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+      Personalizado
+    </button>
+</div>
+<!-- Total Spent Card (Presidential Navy Gradient Lift) -->
+<div class="relative overflow-hidden rounded-xl bg-gradient-to-br from-primary-container via-secondary to-primary-container p-margin text-surface-bright shadow-[0_10px_25px_-4px_rgba(11,37,69,0.18)]">
+<!-- Subtle architectural overlay shapes -->
+<div class="absolute -right-8 -bottom-8 w-36 h-36 rounded-full bg-secondary-container/10 blur-xl pointer-events-none"></div>
+<div class="absolute top-2 right-4 text-surface-bright/10 pointer-events-none select-none">
+<span class="material-symbols-outlined text-[90px]">query_stats</span>
+</div>
+<div class="relative z-10 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-secondary-fixed-dim uppercase tracking-wider flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed animate-pulse"></span>
+          Total Gastado en Octubre
+        </span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-bright/15 text-surface-bright backdrop-blur-sm">
+          31 días
+        </span>
+</div>
+<div class="flex items-baseline gap-1.5 my-1">
+<span class="font-headline-sm text-headline-sm text-secondary-fixed-dim font-bold">S/</span>
+<span class="font-display-currency text-display-currency tracking-tight font-extrabold text-surface-bright" id="total-spent-display">3,559.50</span>
+</div>
+<!-- Comparative metric pill -->
+<div class="flex items-center gap-2 pt-space-xs">
+<div class="flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-bright/15 text-surface-bright backdrop-blur-md">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">trending_down</span>
+<span class="font-label-sm text-label-sm font-semibold">14% menos</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary-fixed-dim truncate">
+          Ahorro de <span class="font-semibold text-surface-bright">S/ 580.00</span> vs mes anterior
+        </p>
+</div>
+</div>
+</div>
+<!-- Interactive Donut Chart Container -->
+<div class="rounded-xl bg-surface-container-lowest p-margin shadow-[0_4px_20px_-2px_rgba(11,37,69,0.05)] flex flex-col items-center">
+<div class="w-full flex items-center justify-between mb-space-md">
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Distribución Porcentual</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Toca un segmento para inspeccionar</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">pie_chart</span>
+</div>
+</div>
+<!-- SVG Donut Chart with CSS Dasharrays (Perimeter = 2 * PI * 74 ~= 465) -->
+<!-- Segments: 
+         1. Alimentación (38% = 176.7) - Royal Blue #1D4ED8
+         2. Vivienda (25% = 116.25) - Navy #0B2545
+         3. Transporte (15% = 69.75) - Sky Accent #38BDF8
+         4. Educación (12% = 55.8) - Emerald #10B981
+         5. Ocio (10% = 46.5) - Amber #F59E0B
+    -->
+<div class="relative w-60 h-60 flex items-center justify-center my-space-xs">
+<svg class="w-full h-full -rotate-90 transform" viewbox="0 0 180 180">
+<!-- Background Track -->
+<circle cx="90" cy="90" fill="transparent" r="74" stroke="#eff4ff" stroke-width="17"></circle>
+<!-- Segment 1: Alimentación (38%) -->
+<circle class="transition-all duration-300 cursor-pointer hover:stroke-width-[21] focus:stroke-width-[21]" cx="90" cy="90" data-amount="S/ 1,352.60" data-name="Alimentación y Supermercado" data-pct="38%" fill="transparent" id="seg-1" r="74" stroke="#1D4ED8" stroke-dasharray="176.7 465" stroke-dashoffset="0" stroke-linecap="butt" stroke-width="17"></circle>
+<!-- Segment 2: Vivienda (25%) offset = -176.7 -->
+<circle class="transition-all duration-300 cursor-pointer hover:stroke-width-[21] focus:stroke-width-[21]" cx="90" cy="90" data-amount="S/ 889.87" data-name="Vivienda y Servicios" data-pct="25%" fill="transparent" id="seg-2" r="74" stroke="#0B2545" stroke-dasharray="116.25 465" stroke-dashoffset="-176.7" stroke-linecap="butt" stroke-width="17"></circle>
+<!-- Segment 3: Transporte (15%) offset = -(176.7 + 116.25) = -292.95 -->
+<circle class="transition-all duration-300 cursor-pointer hover:stroke-width-[21] focus:stroke-width-[21]" cx="90" cy="90" data-amount="S/ 533.92" data-name="Transporte y Movilidad" data-pct="15%" fill="transparent" id="seg-3" r="74" stroke="#38BDF8" stroke-dasharray="69.75 465" stroke-dashoffset="-292.95" stroke-linecap="butt" stroke-width="17"></circle>
+<!-- Segment 4: Educación (12%) offset = -(292.95 + 69.75) = -362.7 -->
+<circle class="transition-all duration-300 cursor-pointer hover:stroke-width-[21] focus:stroke-width-[21]" cx="90" cy="90" data-amount="S/ 427.14" data-name="Educación EPISeI UTEA" data-pct="12%" fill="transparent" id="seg-4" r="74" stroke="#10B981" stroke-dasharray="55.8 465" stroke-dashoffset="-362.7" stroke-linecap="butt" stroke-width="17"></circle>
+<!-- Segment 5: Ocio (10%) offset = -(362.7 + 55.8) = -418.5 -->
+<circle class="transition-all duration-300 cursor-pointer hover:stroke-width-[21] focus:stroke-width-[21]" cx="90" cy="90" data-amount="S/ 355.95" data-name="Ocio y Entretenimiento" data-pct="10%" fill="transparent" id="seg-5" r="74" stroke="#F59E0B" stroke-dasharray="46.5 465" stroke-dashoffset="-418.5" stroke-linecap="butt" stroke-width="17"></circle>
+</svg>
+<!-- Donut Hole Content (Dynamic Indicator on Segment Tap) -->
+<div class="absolute flex flex-col items-center justify-center text-center px-4 pointer-events-none transition-all" id="donut-center">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider" id="center-label">Gastos Totales</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight" id="center-amount">S/ 3,559.50</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-medium mt-0.5" id="center-badge">Octubre 2023</span>
+</div>
+</div>
+<!-- Quick Pill Legend -->
+<div class="flex flex-wrap items-center justify-center gap-space-xs pt-space-sm max-w-xs">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-low font-body-sm text-body-sm text-on-surface">
+<span class="w-2.5 h-2.5 rounded-full bg-[#1D4ED8]"></span>Alimentos 38%
+      </span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-low font-body-sm text-body-sm text-on-surface">
+<span class="w-2.5 h-2.5 rounded-full bg-[#0B2545]"></span>Vivienda 25%
+      </span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-low font-body-sm text-body-sm text-on-surface">
+<span class="w-2.5 h-2.5 rounded-full bg-[#38BDF8]"></span>Transporte 15%
+      </span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-low font-body-sm text-body-sm text-on-surface">
+<span class="w-2.5 h-2.5 rounded-full bg-[#10B981]"></span>UTEA 12%
+      </span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-low font-body-sm text-body-sm text-on-surface">
+<span class="w-2.5 h-2.5 rounded-full bg-[#F59E0B]"></span>Ocio 10%
+      </span>
+</div>
+</div>
+<!-- Detailed Category Breakdown Section -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between pt-space-xs">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Desglose Detallado</h2>
+<span class="font-label-sm text-label-sm text-secondary font-medium">5 Categorías</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<!-- Item 1: Alimentación y Supermercado -->
+<div class="category-card p-margin-mobile rounded-xl bg-surface-container-lowest shadow-[0_2px_8px_rgba(11,37,69,0.03)] flex flex-col gap-2.5 cursor-pointer active:scale-[0.99] transition-transform" data-amount="S/ 1,352.60" data-category="Alimentación y Supermercado" data-pct="38%">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-blue-50 text-[#1D4ED8] flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">restaurant</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Alimentación</span>
+<span class="font-body-sm text-body-sm text-outline">Supermercados y restaurantes · 24 trans.</span>
+</div>
+</div>
+<div class="text-right">
+<div class="font-headline-sm text-headline-sm text-primary font-bold">- S/ 1,352.60</div>
+<span class="font-label-sm text-label-sm text-[#1D4ED8] font-bold">38%</span>
+</div>
+</div>
+<!-- Progress track -->
+<div class="w-full h-2 rounded-full bg-surface-container-low overflow-hidden">
+<div class="h-full rounded-full bg-[#1D4ED8]" style="width: 38%;"></div>
+</div>
+</div>
+<!-- Item 2: Vivienda y Servicios -->
+<div class="category-card p-margin-mobile rounded-xl bg-surface-container-lowest shadow-[0_2px_8px_rgba(11,37,69,0.03)] flex flex-col gap-2.5 cursor-pointer active:scale-[0.99] transition-transform" data-amount="S/ 889.87" data-category="Vivienda y Servicios" data-pct="25%">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-slate-100 text-[#0B2545] flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">home</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Vivienda &amp; Servicios</span>
+<span class="font-body-sm text-body-sm text-outline">Luz, agua, internet y dpto · 5 trans.</span>
+</div>
+</div>
+<div class="text-right">
+<div class="font-headline-sm text-headline-sm text-primary font-bold">- S/ 889.87</div>
+<span class="font-label-sm text-label-sm text-[#0B2545] font-bold">25%</span>
+</div>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-low overflow-hidden">
+<div class="h-full rounded-full bg-[#0B2545]" style="width: 25%;"></div>
+</div>
+</div>
+<!-- Item 3: Transporte y Movilidad -->
+<div class="category-card p-margin-mobile rounded-xl bg-surface-container-lowest shadow-[0_2px_8px_rgba(11,37,69,0.03)] flex flex-col gap-2.5 cursor-pointer active:scale-[0.99] transition-transform" data-amount="S/ 533.92" data-category="Transporte y Movilidad" data-pct="15%">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-sky-50 text-[#0284c7] flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">directions_subway</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Transporte (Metropolitano/Taxi)</span>
+<span class="font-body-sm text-body-sm text-outline">Recargas y taxis locales · 18 trans.</span>
+</div>
+</div>
+<div class="text-right">
+<div class="font-headline-sm text-headline-sm text-primary font-bold">- S/ 533.92</div>
+<span class="font-label-sm text-label-sm text-[#0284c7] font-bold">15%</span>
+</div>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-low overflow-hidden">
+<div class="h-full rounded-full bg-[#38BDF8]" style="width: 15%;"></div>
+</div>
+</div>
+<!-- Item 4: Educación y Universidad UTEA -->
+<div class="category-card p-margin-mobile rounded-xl bg-surface-container-lowest shadow-[0_2px_8px_rgba(11,37,69,0.03)] flex flex-col gap-2.5 cursor-pointer active:scale-[0.99] transition-transform" data-amount="S/ 427.14" data-category="Educación EPISeI UTEA" data-pct="12%">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-emerald-50 text-[#10B981] flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">school</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Educación EPISeI UTEA</span>
+<span class="font-body-sm text-body-sm text-outline">Matrícula, libros y talleres · 3 trans.</span>
+</div>
+</div>
+<div class="text-right">
+<div class="font-headline-sm text-headline-sm text-primary font-bold">- S/ 427.14</div>
+<span class="font-label-sm text-label-sm text-[#10B981] font-bold">12%</span>
+</div>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-low overflow-hidden">
+<div class="h-full rounded-full bg-[#10B981]" style="width: 12%;"></div>
+</div>
+</div>
+<!-- Item 5: Ocio y Salidas -->
+<div class="category-card p-margin-mobile rounded-xl bg-surface-container-lowest shadow-[0_2px_8px_rgba(11,37,69,0.03)] flex flex-col gap-2.5 cursor-pointer active:scale-[0.99] transition-transform" data-amount="S/ 355.95" data-category="Ocio y Entretenimiento" data-pct="10%">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-amber-50 text-[#F59E0B] flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">local_cafe</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Ocio y Salidas</span>
+<span class="font-body-sm text-body-sm text-outline">Cine, streaming y cafetería · 8 trans.</span>
+</div>
+</div>
+<div class="text-right">
+<div class="font-headline-sm text-headline-sm text-primary font-bold">- S/ 355.95</div>
+<span class="font-label-sm text-label-sm text-[#F59E0B] font-bold">10%</span>
+</div>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-low overflow-hidden">
+<div class="h-full rounded-full bg-[#F59E0B]" style="width: 10%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Export Actions Block -->
+<div class="rounded-xl bg-surface-container-low p-margin flex flex-col gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">description</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Reporte Consolidado</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Descarga el estado contable certificado para sustentos personales o académicos.</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-xs pt-1">
+<button class="h-12 flex items-center justify-center gap-2 rounded-xl bg-primary text-on-primary font-label-md text-label-md active:scale-95 transition-transform shadow-sm" id="btn-export-pdf" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+        Exportar PDF
+      </button>
+<button class="h-12 flex items-center justify-center gap-2 rounded-xl bg-surface-container-lowest text-on-surface font-label-md text-label-md active:scale-95 transition-transform shadow-sm" id="btn-export-excel" type="button">
+<span class="material-symbols-outlined text-[18px] text-[#10B981]">table_view</span>
+        Exportar Excel
+      </button>
+</div>
+</div>
+<!-- Toast notification element for micro-delight feedback -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 bg-primary-container text-surface-bright px-4 py-2.5 rounded-full shadow-lg font-label-md text-label-md flex items-center gap-2 opacity-0 pointer-events-none transition-all duration-300" id="feedback-toast">
+<span class="material-symbols-outlined text-[18px] text-secondary-container">check_circle</span>
+<span id="toast-message">Reporte generado con éxito</span>
+</div>
+</div>
+<script>
+  (function() {
+    const centerLabel = document.getElementById('center-label');
+    const centerAmount = document.getElementById('center-amount');
+    const centerBadge = document.getElementById('center-badge');
+    const toast = document.getElementById('feedback-toast');
+    const toastMsg = document.getElementById('toast-message');
+
+    function showToast(message) {
+      if (!toast) return;
+      toastMsg.textContent = message;
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      toast.classList.add('opacity-100');
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'pointer-events-none');
+        toast.classList.remove('opacity-100');
+      }, 2500);
+    }
+
+    // Interactive Donut Segments
+    const segments = document.querySelectorAll('svg circle[id^="seg-"]');
+    segments.forEach(circle => {
+      circle.addEventListener('click', () => {
+        const name = circle.getAttribute('data-name');
+        const amount = circle.getAttribute('data-amount');
+        const pct = circle.getAttribute('data-pct');
+
+        if (centerLabel && centerAmount && centerBadge) {
+          centerLabel.textContent = pct + ' del total';
+          centerAmount.textContent = amount;
+          centerBadge.textContent = name;
+        }
+
+        // Visual flash highlight
+        segments.forEach(c => c.style.opacity = '0.45');
+        circle.style.opacity = '1';
+
+        setTimeout(() => {
+          segments.forEach(c => c.style.opacity = '1');
+        }, 3000);
+      });
+    });
+
+    // Clicking category cards updates donut center and scrolls gracefully
+    const catCards = document.querySelectorAll('.category-card');
+    catCards.forEach(card => {
+      card.addEventListener('click', () => {
+        const cat = card.getAttribute('data-category');
+        const amt = card.getAttribute('data-amount');
+        const pct = card.getAttribute('data-pct');
+
+        if (centerLabel && centerAmount && centerBadge) {
+          centerLabel.textContent = pct + ' de Octubre';
+          centerAmount.textContent = amt;
+          centerBadge.textContent = cat;
+        }
+        showToast('Categoría: ' + cat);
+      });
+    });
+
+    // Period selector toggles
+    const periodChips = document.querySelectorAll('.period-chip');
+    periodChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        periodChips.forEach(c => {
+          c.classList.remove('bg-primary-container', 'text-surface-bright', 'shadow-sm');
+          c.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+        });
+        chip.classList.add('bg-primary-container', 'text-surface-bright', 'shadow-sm');
+        chip.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+        showToast('Periodo: ' + chip.textContent.trim());
+      });
+    });
+
+    // Export buttons feedback
+    const btnPdf = document.getElementById('btn-export-pdf');
+    const btnExcel = document.getElementById('btn-export-excel');
+    const btnTop = document.getElementById('btn-export-top');
+
+    if (btnPdf) {
+      btnPdf.addEventListener('click', () => showToast('Exportando PDF de Octubre...'));
+    }
+    if (btnExcel) {
+      btnExcel.addEventListener('click', () => showToast('Generando libro Excel (.xlsx)...'));
+    }
+    if (btnTop) {
+      btnTop.addEventListener('click', () => showToast('Menú de exportación listo'));
+    }
+  })();
+</script><footer class="w-full py-space-lg px-margin-mobile text-center select-none"><p class="font-footer-institutional text-footer-institutional text-outline uppercase tracking-wider">FINANPER · Programación Móvil EPISeI - UTEA</p></footer></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-4px_20px_rgba(11,37,69,0.05)]" data-active-classes="text-secondary font-semibold"><div class="flex items-center justify-between h-16 px-gutter-mobile relative"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="inicio" href="#"><span class="material-symbols-outlined text-[22px]">dashboard</span><span class="font-label-sm text-label-sm">Inicio</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 transition-colors text-secondary font-semibold" data-path="analisis" href="#"><span class="material-symbols-outlined text-[22px]">insights</span><span class="font-label-sm text-label-sm">Análisis</span></a><div class="relative -top-4 flex items-center justify-center"><a aria-label="Registrar movimiento" class="w-14 h-14 rounded-full bg-primary-container text-surface flex items-center justify-center shadow-[0_8px_20px_rgba(11,37,69,0.3)] active:scale-95 transition-transform" data-path="registrar-movimiento" href="#"><span class="material-symbols-outlined text-[28px] text-surface-bright">add</span></a></div><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="presupuesto" href="#"><span class="material-symbols-outlined text-[22px]">account_balance_wallet</span><span class="font-label-sm text-label-sm">Presupuesto</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="perfil" href="#"><span class="material-symbols-outlined text-[22px]">person</span><span class="font-label-sm text-label-sm">Perfil</span></a></div></nav></body></html>
